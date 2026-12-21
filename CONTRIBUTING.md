@@ -70,5 +70,14 @@ To run sync workers:
 php bin/console packagist:run-workers -vvv
 ```
 
+### Publishing to GitHub Container Registry
+
+The GitHub registry workflow uses `GITHUB_TOKEN` to publish `ghcr.io/ejtj3/packeton`.
+For an existing package, a package administrator must grant `EJTJ3/packeton`
+write access under **Package settings → Manage Actions access**, or configure the
+package to inherit access from the linked repository. The workflow's
+`packages: write` permission and source label alone cannot grant access to an
+existing package. After updating access, rerun the workflow.
+
 ENJOY
 -----
